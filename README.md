@@ -8,7 +8,7 @@ A fridge's worst advice, one line, for make.fun's "Your Fridge's Worst Advice" b
 
 The line it writes:
 
-> The eggs are hatching a plan in their carton. Eat them first — breakfast is a pre-emptive strike.
+> That fish smells loud—eat it fast before the neighbors call the cops.
 
 ## Run it
 

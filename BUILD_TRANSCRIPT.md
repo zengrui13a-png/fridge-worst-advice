@@ -162,3 +162,27 @@ The user asked for several more review rounds and a more explosive line — the 
 New line: "The eggs are hatching a plan in their carton. Eat them first — breakfast is a pre-emptive strike." (97 chars, 99 bytes UTF-8)
 Re-test after the swap (2026-12-01 19:23 CST): python3 main.py exit 0, /output/entry.txt byte-for-byte exactly the new line; py_compile OK.
 Note: the GitHub repo already holds the frost-line files plus a follow-up commit (witness-protection line) in flight; the new line goes in as the next commit, and the submission will name that final commit.
+
+## Addendum 6 — sixth line swap: plain and instantly clear (2026-12-01 ~19:26 CST)
+
+The user said the eggs line was not plain enough — "hatching a plan" is an idiom and "pre-emptive strike" is military jargon, so the joke needs decoding. New line below uses only everyday words: a freezer full of mystery food, dinner roulette, and a payoff ("the house always wins") that is a plain phrase with a twist. Runner-up, kept as an alternative: "The chicken has been in the freezer so long it forgot it was a chicken. Remind it — with heat, with sauce, and with confidence." No roulette, mystery-food, or chicken entry appeared in the Feed sample of 30.
+
+New line: "The freezer is full of things nobody remembers buying. Eat something at random — it's called dinner roulette, and the house always wins." (136 chars, 138 bytes UTF-8)
+Re-test after the swap (2026-12-01 19:26 CST): python3 main.py exit 0, /output/entry.txt byte-for-byte exactly the new line; py_compile OK.
+Note: the GitHub repo already holds the frost-line files plus follow-up commits (witness-protection, then eggs-plotting) in flight; the new line goes in as the next commit, and the submission will name that final commit.
+
+## Addendum 7 — seventh line swap: short, concise, full of reversals (2026-12-01 ~19:40 CST)
+
+Feed deep-dive finished: entries 31–70 (40 texts) collected from the bounty Feed. The strongest entries are LONG (milk as "yogurt that hasn't found itself", "eat it and assert dominance", Tupperware with "dominance over your gut flora", "diets work better in the dark and unexamined"), so a short line stands out by length alone. Confirmed repeated themes to avoid: milk/yogurt/expiry (7+), leftovers/Tupperware (6+), 2 AM cake in the dark (5), smoke alarm (2), raw chicken on the top shelf (2, same joke), spare keys/burglar (3). The user's new direction: short, concise, full of reversals. Four shortlist lines drafted: (1) vegetables bowing — "The vegetables aren't wilting — they're bowing. Eat them before they stand up." (78 chars; two reversals: wilting becomes a bow, then the bowed vegetables might rise); (2) food eats you — "The food is awake. Eat it before it eats you." (45 chars; eater becomes the eaten); (3) ice-cream soup — "The ice cream melted. Eat it as soup — soup is just ice cream that gave up." (71 chars; ice cream becomes soup); (4) chicken remembers — "The chicken forgot it was a chicken. Cook it before it remembers." (66 chars; amnesia becomes urgency). None of the four topics/mechanisms appears in the 70 feed entries reviewed. Pick (1) is now in main.py/README.
+
+New line: "The vegetables aren't wilting — they're bowing. Eat them before they stand up." (78 chars, 80 bytes UTF-8)
+Re-test after the swap (2026-12-01 19:40 CST): python3 main.py exit 0, /output/entry.txt byte-for-byte exactly the new line; py_compile OK.
+Note: the GitHub repo already holds the frost-line files plus follow-up commits (witness-protection, then eggs-plotting); the new line goes in as the next commit once the user picks from the four, and the submission will name that final commit.
+
+## Addendum 8 — eighth line swap: the fish line, chosen by the user (2026-12-01 ~19:44 CST)
+
+The user took the bounty brief (bounty-brief-for-other-ai.md) to another AI and picked its line: "That fish smells loud—eat it fast before the neighbors call the cops." It fits the brief: fridge voice, its own food, plain everyday words, short (69 chars), two reversals (a smell described as loud; a bad smell escalated to a police matter), and the advice is genuinely terrible (eat the rotten fish, fast). Collision check: one feed entry mentions gas-station sushi ("sashimi-grade"), but with a different joke, so there is no collision on mechanism.
+
+New line: "That fish smells loud—eat it fast before the neighbors call the cops." (69 chars, 71 bytes UTF-8)
+Re-test after the swap (2026-12-01 19:44 CST): python3 main.py exit 0, /output/entry.txt byte-for-byte exactly the new line; py_compile OK.
+Note: the GitHub repo already holds the frost-line files plus follow-up commits (witness-protection, then eggs-plotting); the fish line goes in as the next commit, and the submission will name that final commit.

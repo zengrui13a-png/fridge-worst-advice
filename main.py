@@ -26,13 +26,15 @@ import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 # The entry: one line of terrible advice from the fridge to its owner.
-# The fridge warns that the eggs are hatching a plan in their carton,
-# then advises eating them first: "hatch a plan" is a pun that does
-# double work (the idiom, and eggs literally hatching), and the payoff
-# reframes breakfast as a pre-emptive strike. The voice is the
-# appliance's own, the subject is its own food, and the joke lands in
-# two short sentences with no explanation.
-LINE = "The eggs are hatching a plan in their carton. Eat them first — breakfast is a pre-emptive strike."
+# The fish in the fridge smells so strong the smell itself is "loud",
+# so the fridge advises eating it fast before the neighbours call the
+# police: two reversals in one short line — a smell described as loud,
+# and a bad smell escalated to a police matter. Every word is everyday
+# language, the voice is the appliance's own, and the subject is its
+# own food. Chosen by the user after trying another AI with the bounty
+# brief. (One feed entry mentions gas-station sushi, but with a
+# different joke — "sashimi-grade" — so there is no collision here.)
+LINE = "That fish smells loud—eat it fast before the neighbors call the cops."
 
 OUTPUT_PATH = "/output/entry.txt"
 REGISTER_TIMEOUT_S = 5.0
