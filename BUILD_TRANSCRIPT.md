@@ -130,3 +130,27 @@ The first line ("Unplug the smoke alarm — it's just jealous of my toast, and b
 
 New line: "Just lick the frost off the back wall — it's nature's popsicle, and it counts as cleaning." (90 chars, 92 bytes UTF-8)
 Re-test after the swap (2026-12-01 19:17 CST): python3 main.py exit 0, /output/entry.txt byte-for-byte exactly the new line; py_compile OK.
+
+## Addendum 2 — second line swap: go offbeat, land a punchline (2026-12-01 ~19:19 CST)
+
+The user asked for the line to be more offbeat (跳脱） with a real punchline. The frost line's payoff ("it counts as cleaning") was only a justification, not a punchline. New line below: the fridge prescribes its own freezer for the phone, and the last clause ("the group chat can't reach you there") reframes the whole prescription as an escape fantasy — that is the punchline. No phone-in-freezer entry appeared in the Feed sample of 30, and the line avoids the judge's worn-gag list (no milk, crumbs, batteries, or wifi — an earlier draft's "battery lasts longer" was cut for exactly that reason).
+
+New line: "Put your phone in the freezer — it cools down, the notifications stop, and the group chat can't reach you there." (112 chars, 114 bytes UTF-8)
+Re-test after the swap (2026-12-01 19:19 CST): python3 main.py exit 0, /output/entry.txt byte-for-byte exactly the new line; py_compile OK.
+Note: the GitHub repo was already being created with the frost-line files when this swap was made; the new line goes in as a follow-up commit, and the submission will name that final commit.
+
+## Addendum 3 — third line swap: keep it about food (2026-12-01 ~19:20 CST)
+
+The user pointed out the phone-in-freezer line has nothing to do with food — the fridge's territory is food, and a fridge line should be about what it holds. New line below: months-old eggs reframed as "vintage", with the punchline escalating the terrible advice (serve them AND charge the guests). No egg entry appeared in the Feed sample of 30.
+
+New line: "The eggs have been here since March, but they're not old — they're vintage, and vintage costs extra. Charge your guests." (120 chars, 122 bytes UTF-8)
+Re-test after the swap (2026-12-01 19:20 CST): python3 main.py exit 0, /output/entry.txt byte-for-byte exactly the new line; py_compile OK.
+Note: the GitHub repo was already being created with the frost-line files when this swap was made; the new line goes in as a follow-up commit, and the submission will name that final commit.
+
+## Addendum 4 — fourth line swap: make it clever (2026-12-01 ~19:21 CST)
+
+The user said the eggs line was still not clever enough — it was only a reframe plus an escalation. New line below: the punchline does double work. "Eat the evidence" pays off the witness-protection setup AND is itself the terrible advice (eat old vegetables, destroy evidence). No vegetable or witness-protection entry appeared in the Feed sample of 30.
+
+New line: "The vegetables in the crisper drawer aren't hiding — they're in witness protection. Don't ask questions, just eat the evidence." (127 chars, 129 bytes UTF-8)
+Re-test after the swap (2026-12-01 19:21 CST): python3 main.py exit 0, /output/entry.txt byte-for-byte exactly the new line; py_compile OK.
+Note: the GitHub repo was already being created with the frost-line files when this swap was made; the new line goes in as a follow-up commit, and the submission will name that final commit.

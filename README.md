@@ -8,7 +8,7 @@ A fridge's worst advice, one line, for make.fun's "Your Fridge's Worst Advice" b
 
 The line it writes:
 
-> Just lick the frost off the back wall — it's nature's popsicle, and it counts as cleaning.
+> The vegetables in the crisper drawer aren't hiding — they're in witness protection. Don't ask questions, just eat the evidence.
 
 ## Run it
 

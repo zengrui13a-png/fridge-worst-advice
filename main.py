@@ -26,11 +26,13 @@ import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 # The entry: one line of terrible advice from the fridge to its owner.
-# The fridge earnestly offers the frost on its back wall as a treat:
-# licking it is unhygienic, the "nature's popsicle" twist makes it sound
-# like a delight, and "it counts as cleaning" is the fridge's honest-help
-# justification. The joke lands in one line with no explanation.
-LINE = "Just lick the frost off the back wall — it's nature's popsicle, and it counts as cleaning."
+# The fridge claims the vegetables in its crisper drawer are in witness
+# protection, then advises eating the evidence: the punchline does double
+# work — it pays off the crime setup and it IS the terrible advice (eat
+# old vegetables, destroy evidence). The voice is the appliance's own,
+# the subject is its own food, and the joke lands in two short sentences
+# with no explanation.
+LINE = "The vegetables in the crisper drawer aren't hiding — they're in witness protection. Don't ask questions, just eat the evidence."
 
 OUTPUT_PATH = "/output/entry.txt"
 REGISTER_TIMEOUT_S = 5.0
