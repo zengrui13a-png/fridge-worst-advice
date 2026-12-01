@@ -26,13 +26,13 @@ import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 # The entry: one line of terrible advice from the fridge to its owner.
-# The fridge claims the vegetables in its crisper drawer are in witness
-# protection, then advises eating the evidence: the punchline does double
-# work — it pays off the crime setup and it IS the terrible advice (eat
-# old vegetables, destroy evidence). The voice is the appliance's own,
-# the subject is its own food, and the joke lands in two short sentences
-# with no explanation.
-LINE = "The vegetables in the crisper drawer aren't hiding — they're in witness protection. Don't ask questions, just eat the evidence."
+# The fridge warns that the eggs are hatching a plan in their carton,
+# then advises eating them first: "hatch a plan" is a pun that does
+# double work (the idiom, and eggs literally hatching), and the payoff
+# reframes breakfast as a pre-emptive strike. The voice is the
+# appliance's own, the subject is its own food, and the joke lands in
+# two short sentences with no explanation.
+LINE = "The eggs are hatching a plan in their carton. Eat them first — breakfast is a pre-emptive strike."
 
 OUTPUT_PATH = "/output/entry.txt"
 REGISTER_TIMEOUT_S = 5.0

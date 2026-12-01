@@ -154,3 +154,11 @@ The user said the eggs line was still not clever enough — it was only a refram
 New line: "The vegetables in the crisper drawer aren't hiding — they're in witness protection. Don't ask questions, just eat the evidence." (127 chars, 129 bytes UTF-8)
 Re-test after the swap (2026-12-01 19:21 CST): python3 main.py exit 0, /output/entry.txt byte-for-byte exactly the new line; py_compile OK.
 Note: the GitHub repo was already being created with the frost-line files when this swap was made; the new line goes in as a follow-up commit, and the submission will name that final commit.
+
+## Addendum 5 — fifth line swap: multi-round review, go for explosive (2026-12-01 ~19:23 CST)
+
+The user asked for several more review rounds and a more explosive line — the witness-protection payoff ("eat the evidence") was a familiar trope, not a hit. Review rounds: (1) re-read the judge brief and the Feed sample of 30 for collisions; (2) generated a wide field of food/fridge candidates and scored each against the five judge criteria plus food-domain, offbeat, punchline, and cleverness; (3) shortlisted the two strongest and picked the one whose mechanism does double work. Winner: "hatch a plan" is a pun that works twice (the idiom, and eggs literally hatching), and the payoff reframes breakfast as a pre-emptive strike. Runner-up, kept as an alternative: "The freezer doesn't freeze food, it freezes time — your leftovers from 2019 are still 2019. Eat the past." No egg, hatch, or pre-emptive-strike entry appeared in the Feed sample of 30.
+
+New line: "The eggs are hatching a plan in their carton. Eat them first — breakfast is a pre-emptive strike." (97 chars, 99 bytes UTF-8)
+Re-test after the swap (2026-12-01 19:23 CST): python3 main.py exit 0, /output/entry.txt byte-for-byte exactly the new line; py_compile OK.
+Note: the GitHub repo already holds the frost-line files plus a follow-up commit (witness-protection line) in flight; the new line goes in as the next commit, and the submission will name that final commit.
