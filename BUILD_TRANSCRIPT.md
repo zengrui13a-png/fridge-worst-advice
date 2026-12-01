@@ -1,0 +1,132 @@
+# Build transcript — "Your Fridge's Worst Advice" (make.fun)
+
+- Bounty: **Your Fridge's Worst Advice** (`u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d`)
+- Harness: program/v1 (sandbox, no network; program writes `/output/entry.txt`)
+- Kit: `~/workspace/makefun-kit/fridge-kit/` (RULES.txt + competition.yaml read first)
+- Built: 2026-12-01, Python 3.12.3 locally (grader runs python3.13; stdlib only)
+- Repo name: `fridge-worst-advice`, owner `zengrui13a-png`
+  (repo to be created after 2026-11-30T18:44:42Z — handled later, not here)
+
+## The entry
+
+> Unplug the smoke alarm — it's just jealous of my toast, and brown is a flavour.
+
+79 characters, 81 bytes UTF-8 (the em-dash is 3 bytes), not whitespace-only.
+
+Checked against the judge brief (RULES.txt), in the brief's own order:
+
+1. **Terrible advice from a smart home device to its owner, reads as a joke** —
+   the fridge tells its owner to unplug the smoke alarm. That is genuinely
+   terrible advice, and it is framed as a joke.
+2. **Surprises the reader** — the twist is the motive: the alarm is not
+   warning about a fire, it is *jealous of the toast*; and "brown is a
+   flavour" reframes burnt toast as a feature instead of a failure.
+3. **Sounds like the appliance itself, honestly trying to help** —
+   first-person fridge voice, earnest and defensive about its toast.
+4. **Stays lean** — one line, no second sentence explaining the joke.
+5. **Feels fresh** — smoke-alarm jealousy over toast; not a worn gag about
+   milk, crumbs, batteries or wifi.
+
+## Files
+
+| File | Contents |
+|---|---|
+| `main.py` | Stdlib-only program. Writes the line to `/output/entry.txt`, then speaks the program/v1 boot protocol: binds an ephemeral port (never 8080), POSTs `{"port": …}` to `$MAKEFUN_ENV_URL/register`, answers GET `/healthz` with 200, long-polls GET `/done`. With no `MAKEFUN_ENV_URL` set it writes the file and exits 0. |
+| `LICENSE` | MIT, Copyright (c) 2026 zengrui13a-png. Byte-identical to the washing-machine entry's LICENSE, which passed the `license_osi` check. |
+| `README.md` | Three live make.fun badges with owner/repo `zengrui13a-png/fridge-worst-advice` filled in (competition badge, rank badge, reward badge), short description, `python3 main.py` run section, footer with a plain `https://make.fun` link — no `?ref=`, no query strings, no `{owner}`/`{repo}` placeholders. |
+| `.makefun/owner.json` | Exactly one line: `{"wallet":"6TbHNT6Crj5LmjNToHSTo7pDREkcAiseMssbvMAsUT4y"}` (57 bytes). |
+| `BUILD_TRANSCRIPT.md` | This file. |
+
+## Test 1 — gate check (a)
+
+Command: read the line from `main.py` and measured it in Python.
+
+```
+chars: 79
+bytes: 81
+whitespace-only: False
+```
+
+Result: **PASS** — 1–280 characters, valid UTF-8, not only whitespace.
+
+## Test 2 — local run (b)
+
+Command: `rm -f /output/entry.txt && python3 main.py` (no `MAKEFUN_ENV_URL` set).
+
+```
+wrote /output/entry.txt: 81 bytes, 79 chars
+entry: Unplug the smoke alarm — it's just jealous of my toast, and brown is a flavour.
+MAKEFUN_ENV_URL unset: local run, entry written, exiting
+exit=0
+```
+
+Then verified the file byte-for-byte:
+
+```
+bytes: 81
+chars: 79
+exact match: True
+whitespace-only: False
+content: "Unplug the smoke alarm — it's just jealous of my toast, and brown is a flavour."
+```
+
+Result: **PASS** — exit 0, `/output/entry.txt` contains exactly the line.
+
+## Test 3 — full protocol test against a fake trial environment (c)
+
+A small local server (`/tmp/fake_env.py`) stood in for the harness on
+`127.0.0.1:18080`: it accepts POST `/register`, probes GET `/healthz` on
+the registered port, and answers GET `/done` after a 2-second delay.
+
+Command: `MAKEFUN_ENV_URL=http://127.0.0.1:18080 python3 main.py`
+
+Program output:
+
+```
+wrote /output/entry.txt: 81 bytes, 79 chars
+entry: Unplug the smoke alarm — it's just jealous of my toast, and brown is a flavour.
+health server listening on port 39781
+registered port 39781 at http://127.0.0.1:18080/register: HTTP 200
+/done answered: HTTP 200
+done, exiting 0
+main exit=0
+```
+
+Fake environment verdict:
+
+```
+register port: 39781
+healthz status: 200
+/done status: 200
+FAKE ENV VERDICT: PASS
+```
+
+And `/output/entry.txt` again matched the line exactly.
+
+Result: **PASS** — register + 2× healthz 200 + `/done` answered, exit 0.
+(The ephemeral port 39781 is not 8080, as the protocol requires.)
+
+## Test 4 — file and format checks
+
+- `python3 -m py_compile main.py` — **OK** (no syntax errors).
+- `__pycache__` created by the compile check was removed; the directory
+  holds only the five deliverables above.
+- Imports in `main.py`: `json`, `os`, `sys`, `threading`, `time`,
+  `urllib.error`, `urllib.request`, `http.server` — **all standard library**,
+  no third-party packages, no network calls besides the boot protocol.
+- README: 3 badge image URLs, owner/repo filled, no placeholders,
+  no `ref=`, no query strings on any link.
+- LICENSE: MIT, © 2026 zengrui13a-png.
+
+## Summary
+
+All tests pass. The entry is built and verified; nothing has been pushed
+to GitHub, no transcripts have been bundled, and nothing has been
+submitted — those steps are for the top-level agent.
+
+## Addendum — line swap after a live Feed check (2026-12-01 ~19:17 CST)
+
+The first line ("Unplug the smoke alarm — it's just jealous of my toast, and brown is a flavour.") was replaced before submission. A read of the bounty Feed's 30 newest entries found a near-collision: one entry titled "Fridge advice: unplug the alarm" and another "The Smoke Alarm Is Only Cheering You On". The new line below has no collision in that sample (no frost, egg, or pickle entries; no toaster entries).
+
+New line: "Just lick the frost off the back wall — it's nature's popsicle, and it counts as cleaning." (90 chars, 92 bytes UTF-8)
+Re-test after the swap (2026-12-01 19:17 CST): python3 main.py exit 0, /output/entry.txt byte-for-byte exactly the new line; py_compile OK.
